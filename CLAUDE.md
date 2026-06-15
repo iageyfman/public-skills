@@ -45,10 +45,3 @@ Keep depth out of SKILL.md. Long material (worked examples, source citations, lo
 ## Distribution model
 
 Versions are **not** pinned — every pushed commit is treated as the new version. Users get changes with `/plugin marketplace update`. There is no release step; pushing to the default branch *is* the release, so every commit must leave `claude plugin validate .` passing.
-
-## Current state / gotchas
-
-- **The root `.claude-plugin/marketplace.json` does not exist yet.** Until it does, the marketplace cannot be installed. `fix.sh` generates it (and `plugin.json`); or create it by hand following the structure above.
-- **Not yet a git repo.** `fix.sh` assumes `.git` exists and the remote name contains `public-skills`, and aborts otherwise — `git init` and add the remote before running it.
-- **`fix.sh` is a one-off bootstrap/repair script, not part of the build.** It writes both JSON manifests, rewrites `README.md`, validates the JSON, adds itself to `.gitignore` (it is meant to be excluded from the repo), then commits and pushes. Read it before running — it makes a commit and a push.
-- **`README.md` still uses the old name `igor-skills`** in its install commands; the intended marketplace name is `public-skills`. `fix.sh` rewrites the README to correct this.
