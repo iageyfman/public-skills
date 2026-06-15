@@ -1,0 +1,14 @@
+{
+  "name": "public-skills",
+  "owner": { "name": "Igor" },
+  "description": "Igor's personal collection of Claude skills.",
+  "plugins": [
+    {
+      "name": "copywriting",
+      "source": "./plugins/copywriting",
+      "description": "Write and critique persuasive copy — headlines, ads, landing pages, email, taglines, value props — using the discipline of Ogilvy, Hopkins, Schwartz, Sullivan, and Bernbach.",
+      "category": "writing",
+      "keywords": ["copywriting", "ads", "headlines", "landing-pages", "email", "persuasion"]
+    }
+  ]
+}

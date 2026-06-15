@@ -1,19 +1,19 @@
-# igor-skills
+# public-skills
 
 Igor's personal Claude Code skill marketplace. One plugin so far: **copywriting**.
 
 ## Install
 
 ```
-/plugin marketplace add <your-github-username>/igor-skills
-/plugin install copywriting@igor-skills
+/plugin marketplace add iageyfman/public-skills
+/plugin install copywriting@public-skills
 ```
 
 Test locally before pushing:
 
 ```
-/plugin marketplace add ./igor-skills
-/plugin install copywriting@igor-skills
+/plugin marketplace add ./public-skills
+/plugin install copywriting@public-skills
 ```
 
 ## Update
