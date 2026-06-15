@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+
+# One-off bootstrap/repair script (self-excluded by design)
+fix.sh
